@@ -1,0 +1,10 @@
+{
+  "description": "A mobile-friendly nail technician website showcasing Layza’s nail art, services, prices, and booking details to help Vlaklaagte-bb clients book appointments on WhatsApp.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
